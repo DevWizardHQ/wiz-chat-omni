@@ -31,7 +31,7 @@ const MainScreen: React.FC = () => {
 
   return (
     <SafeAreaView style={styles.safeArea}>
-      <StatusBar barStyle="light-content" backgroundColor={THEME.bgMain} />
+      <StatusBar barStyle="light-content" />
       <View style={styles.container}>
         <Header
           currentModel={currentModel}

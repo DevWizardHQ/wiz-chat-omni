@@ -5,8 +5,8 @@ This is an Expo/React Native mobile application. Prioritize mobile-first pattern
 ## Expo SDK Rules — Do Not Trust Training Data
 
 Expo ships breaking changes every SDK release. Before writing code touching Expo or React Native APIs:
-1. Note Expo major version: Expo SDK 57 (`package.json`).
-2. Fetch matching docs: `https://docs.expo.dev/versions/v57.0.0/`
+1. Note Expo major version: Expo SDK 58 (`package.json`).
+2. Fetch matching docs: `https://docs.expo.dev/versions/v58.0.0/`
 3. Check `https://docs.expo.dev/llms.txt` for common corrections.
 
 ### Commands
